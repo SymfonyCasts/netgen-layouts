@@ -12,7 +12,7 @@ index 2727427..30eaad2 100644
 +CONTENTFUL_ACCESS_TOKEN=b4c0n73n7fu1
 +###< contentful/contentful-bundle ###
 diff --git a/composer.json b/composer.json
-index fc7dc69..e7ec048 100644
+index 3a0f3cf..0a408a2 100644
 --- a/composer.json
 +++ b/composer.json
 @@ -12,6 +12,7 @@
@@ -24,15 +24,15 @@ index fc7dc69..e7ec048 100644
          "pagerfanta/doctrine-orm-adapter": "^3.6",
          "sensio/framework-extra-bundle": "^6.2",
 diff --git a/composer.lock b/composer.lock
-index e06c6a7..e087e0b 100644
+index 1b85b17..b452627 100644
 --- a/composer.lock
 +++ b/composer.lock
 @@ -4,8 +4,71 @@
          "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
          "This file is @generated automatically"
      ],
--    "content-hash": "e4f680aab97afd942c1500c6eede7aac",
-+    "content-hash": "2d664c5107f67da226e6218d733fabb0",
+-    "content-hash": "a110b6cfd3fbf0df747257508c062a47",
++    "content-hash": "47e06a91dbc1512d0ad3dfde5adcafe9",
      "packages": [
 +        {
 +            "name": "aptoma/twig-markdown",
